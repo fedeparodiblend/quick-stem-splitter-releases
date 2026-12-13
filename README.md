@@ -36,7 +36,7 @@ updates.
 |---|---|---|---|---|
 | Mel-Band RoFormer (vocals) | Vocals | Kimberley Jensen | MIT | This repository's `models-1` release, converted to MLX |
 | HTDemucs FT | Drums, bass, other | Meta AI (Demucs) | MIT | This repository's `models-1` release, converted to MLX |
-| MDX23C DrumSep | Drum parts | aufr33, jarredou | No license published | Downloaded from the [python-audio-separator](https://github.com/nomadkaraoke/python-audio-separator) model release and converted on your Mac; not redistributed here |
+| MDX23C DrumSep | Drum parts | aufr33, jarredou | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) | This repository's `models-1` release, converted to MLX (format only; shared under the same license, for non-commercial use). Optional: without it, every other kind of split works |
 
 Built with [mlx-audio-separator](https://pypi.org/project/mlx-audio-separator/) (MIT) and Apple's
 [MLX](https://github.com/ml-explore/mlx) (MIT).
